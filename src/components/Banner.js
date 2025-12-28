@@ -1,6 +1,5 @@
 import '../styles/Banner.css'
 import logo from '../assets/logo.png'
-import Recommendation from './Recommendation'
 
 function Banner() {
     const title = "La maison jungle"
@@ -11,7 +10,6 @@ function Banner() {
             <img src={logo} alt='La maison jungle' className='lmj-logo' />
             <h1>{title}</h1>
         </div>
-        <Recommendation />
     </div>
     )
 }
